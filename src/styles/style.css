@@ -1,0 +1,17 @@
+a {
+  text-decoration: none;
+  position: relative;
+}
+a::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #4f9857;
+  transition: 0.3s;
+}
+a:hover::before {
+  width: 100%;
+}
